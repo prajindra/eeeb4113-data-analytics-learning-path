@@ -5,7 +5,7 @@
 **An interactive, mastery-based online course for EEEB4113 Data Analytics for Engineers.**
 Students go from zero to expert-level data analytics on real-world energy-system data, with Python running right in the browser.
 
-**[▶ Open the live site](https://YOUR-GITHUB-USERNAME.github.io/eeeb4113-data-analytics-learning-path/)** · [Teaching philosophy](docs/TEACHING-PHILOSOPHY.md) · [Screenshots](#a-tour-of-the-site)
+**[▶ Open the live site](https://prajindra.github.io/eeeb4113-data-analytics-learning-path/)** · [Teaching philosophy](docs/TEACHING-PHILOSOPHY.md) · [Screenshots](#a-tour-of-the-site)
 
 ![7 topics](https://img.shields.io/badge/topics-7-0b4a3c) ![36 lessons](https://img.shields.io/badge/lessons-36-0b4a3c) ![3 levels](https://img.shields.io/badge/levels-Basic%20%E2%86%92%20Intermediate%20%E2%86%92%20Expert-0b4a3c) ![Python in browser](https://img.shields.io/badge/Python-runs%20in%20the%20browser-3776ab) ![No install](https://img.shields.io/badge/install-none-2e7d32)
 
@@ -185,6 +185,6 @@ Each keeps its own licence.
 
 ## Author
 
-**Prajindra Sankar**, lecturer for EEEB4113 Data Analytics for Engineers. I designed this course, its learning path and its teaching approach.
+**Ir. Ts. Dr. Prajindra Sankar**, senior lecturer for EEEB4113 Data Analytics for Engineers. I designed this course, its learning path and its teaching approach.
 
 *All datasets are synthetic and generated for teaching. The site holds no student data.*
